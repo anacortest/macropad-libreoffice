@@ -1,0 +1,320 @@
+{
+  "project": "macro-deck-libreoffice",
+  "id": "lo",
+  "version": "1.0",
+  "toolbar": [
+    ["save", "Save", "document-save", "Ctrl+S"],
+    ["undo", "Undo", "edit-undo", "Ctrl+Z"],
+    ["redo", "Redo", "edit-redo", "Ctrl+Y"],
+    ["find", "Find", "edit-find", "Ctrl+F"]
+  ],
+  "apps": {
+    "writer": {
+      "title": "Writer",
+      "description": "Document editing, paragraph alignment and styles",
+      "buttons": [
+        ["cut", "Cut", "edit-cut", "Ctrl+X"],
+        ["copy", "Copy", "edit-copy", "Ctrl+C"],
+        ["paste", "Paste", "edit-paste", "Ctrl+V"],
+        ["select_all", "Select all", "edit-select-all", "Ctrl+A"],
+        ["bold", "Bold", "format-text-bold", "Ctrl+B"],
+        ["italic", "Italic", "format-text-italic", "Ctrl+I"],
+        ["underline", "Underline", "format-text-underline", "Ctrl+U"],
+        ["link", "Link", "insert-link", "Ctrl+K"],
+        ["align_left", "Align left", "format-justify-left", "Ctrl+L"],
+        ["center", "Center", "format-justify-center", "Ctrl+E"],
+        ["align_right", "Align right", "format-justify-right", "Ctrl+R"],
+        ["justify", "Justify", "format-justify-fill", "Ctrl+J"],
+        ["page_break", "Page break", "document-page-setup", "Ctrl+Enter"],
+        ["spelling", "Spelling", "object-select", "F7"],
+        ["styles", "Styles", "view-list", "@styles"],
+        ["document", "Document", "document-properties", "@document"]
+      ],
+      "menus": {
+        "styles": {
+          "title": "Styles",
+          "buttons": [
+            ["heading_1", "Heading 1", "format-text-bold", "Ctrl+1"],
+            ["heading_2", "Heading 2", "format-text-italic", "Ctrl+2"],
+            ["body_text", "Body text", "format-text-plaintext", "Ctrl+0"],
+            ["bullets", "Bullets", "view-list-bullet", "Shift+F12"],
+            ["numbering", "Numbering", "view-list-ordered", "F12"],
+            ["clear_format", "Clear format", "edit-clear", "Ctrl+M"],
+            ["change_case", "Change case", "insert-text", "Shift+F3"]
+          ]
+        },
+        "document": {
+          "title": "Document",
+          "buttons": [
+            ["new", "New", "document-new", "Ctrl+N"],
+            ["open", "Open", "document-open", "Ctrl+O"],
+            ["print", "Print", "document-print", "Ctrl+P"],
+            ["insert_table", "Insert table", "view-grid", "Ctrl+F12"],
+            ["navigator", "Navigator", "go-jump", "F5"],
+            ["start", "Start", "go-top", "Ctrl+Home"],
+            ["end", "End", "go-bottom", "Ctrl+End"]
+          ]
+        }
+      },
+      "name": "LibreOffice Writer",
+      "icon": "x-office-document-symbolic",
+      "rules": [
+        {
+          "match_desktop": "(?i)^(libreoffice-writer|org[.]libreoffice[.]LibreOffice[.]writer)[.]desktop$"
+        },
+        {
+          "match_app": "(?i)^(libreoffice-writer|org[.]libreoffice[.]LibreOffice[.]writer)$"
+        },
+        {
+          "match_executable": "(?i)^(soffice([.](bin|exe))?|libreoffice)$",
+          "match_title": "(?i)LibreOffice writer[ *]*$"
+        },
+        {
+          "match_app": "(?i)^(libreoffice|org[.]libreoffice[.]LibreOffice|soffice([.]bin)?)$",
+          "match_title": "(?i)LibreOffice writer[ *]*$"
+        }
+      ],
+      "examples": [
+        {
+          "desktop_id": "libreoffice-writer.desktop"
+        },
+        {
+          "app_id": "libreoffice-writer"
+        },
+        {
+          "executable": "soffice.bin",
+          "title": "Example - LibreOffice Writer"
+        },
+        {
+          "app_id": "org.libreoffice.LibreOffice",
+          "title": "Example \u2014 LibreOffice Writer"
+        }
+      ]
+    },
+    "calc": {
+      "title": "Calc",
+      "description": "Cell editing, selections, formatting, filters and formulas",
+      "buttons": [
+        ["cut", "Cut", "edit-cut", "Ctrl+X"],
+        ["copy", "Copy", "edit-copy", "Ctrl+C"],
+        ["paste", "Paste", "edit-paste", "Ctrl+V"],
+        ["select_all", "Select all", "edit-select-all", "Ctrl+A"],
+        ["edit_cell", "Edit cell", "document-edit", "F2"],
+        ["format_cells", "Format cells", "document-properties", "Ctrl+1"],
+        ["fill_down", "Fill down", "go-down", "Ctrl+D"],
+        ["filter", "Filter", "view-sort-ascending", "Ctrl+Shift+L"],
+        ["select_row", "Select row", "view-list", "Shift+Space"],
+        ["select_column", "Select column", "view-dual", "Ctrl+Space"],
+        ["first_cell", "First cell", "go-home", "Ctrl+Home"],
+        ["last_cell", "Last cell", "go-bottom", "Ctrl+End"],
+        ["navigator", "Navigator", "go-jump", "F5"],
+        ["define_name", "Define name", "insert-text", "Ctrl+F3"],
+        ["function", "Function", "system-run", "Ctrl+F2"],
+        ["more", "More", "view-more", "@more"]
+      ],
+      "menus": {
+        "more": {
+          "title": "Workbook",
+          "buttons": [
+            ["new", "New", "document-new", "Ctrl+N"],
+            ["open", "Open", "document-open", "Ctrl+O"],
+            ["print", "Print", "document-print", "Ctrl+P"],
+            ["link", "Link", "insert-link", "Ctrl+K"],
+            ["bold", "Bold", "format-text-bold", "Ctrl+B"],
+            ["italic", "Italic", "format-text-italic", "Ctrl+I"],
+            ["underline", "Underline", "format-text-underline", "Ctrl+U"],
+            ["reference", "Reference", "view-grid", "F4"]
+          ]
+        }
+      },
+      "name": "LibreOffice Calc",
+      "icon": "x-office-spreadsheet-symbolic",
+      "rules": [
+        {
+          "match_desktop": "(?i)^(libreoffice-calc|org[.]libreoffice[.]LibreOffice[.]calc)[.]desktop$"
+        },
+        {
+          "match_app": "(?i)^(libreoffice-calc|org[.]libreoffice[.]LibreOffice[.]calc)$"
+        },
+        {
+          "match_executable": "(?i)^(soffice([.](bin|exe))?|libreoffice)$",
+          "match_title": "(?i)LibreOffice calc[ *]*$"
+        },
+        {
+          "match_app": "(?i)^(libreoffice|org[.]libreoffice[.]LibreOffice|soffice([.]bin)?)$",
+          "match_title": "(?i)LibreOffice calc[ *]*$"
+        }
+      ],
+      "examples": [
+        {
+          "desktop_id": "libreoffice-calc.desktop"
+        },
+        {
+          "app_id": "libreoffice-calc"
+        },
+        {
+          "executable": "soffice.bin",
+          "title": "Example - LibreOffice Calc"
+        },
+        {
+          "app_id": "org.libreoffice.LibreOffice",
+          "title": "Example \u2014 LibreOffice Calc"
+        }
+      ]
+    },
+    "impress": {
+      "title": "Impress",
+      "description": "Slide editing, object grouping and presentation controls",
+      "buttons": [
+        ["start_show", "Start show", "media-playback-start", "F5"],
+        ["from_here", "From here", "media-seek-forward", "Shift+F5"],
+        ["present", "Present", "view-fullscreen", "@show"],
+        ["new_slide", "New slide", "list-add", "Ctrl+M"],
+        ["duplicate", "Duplicate", "view-dual", "Shift+F3"],
+        ["group", "Group", "view-app-grid", "Ctrl+Shift+G"],
+        ["ungroup", "Ungroup", "view-grid", "Ctrl+Alt+Shift+G"],
+        ["edit_text", "Edit text", "insert-text", "F2"],
+        ["cut", "Cut", "edit-cut", "Ctrl+X"],
+        ["copy", "Copy", "edit-copy", "Ctrl+C"],
+        ["paste", "Paste", "edit-paste", "Ctrl+V"],
+        ["select_all", "Select all", "edit-select-all", "Ctrl+A"],
+        ["bold", "Bold", "format-text-bold", "Ctrl+B"],
+        ["italic", "Italic", "format-text-italic", "Ctrl+I"],
+        ["underline", "Underline", "format-text-underline", "Ctrl+U"],
+        ["more", "More", "view-more", "@more"]
+      ],
+      "menus": {
+        "show": {
+          "title": "During slide show",
+          "buttons": [
+            ["previous", "Previous", "go-previous", "Left"],
+            ["next", "Next", "go-next", "Right"],
+            ["first_slide", "First slide", "media-skip-backward", "Home"],
+            ["last_slide", "Last slide", "media-skip-forward", "End"],
+            ["black_screen", "Black screen", "view-conceal", "B"],
+            ["white_screen", "White screen", "view-reveal", "W"],
+            ["end_show", "End show", "media-playback-stop", "Escape"]
+          ]
+        },
+        "more": {
+          "title": "Presentation",
+          "buttons": [
+            ["new", "New", "document-new", "Ctrl+N"],
+            ["open", "Open", "document-open", "Ctrl+O"],
+            ["print", "Print", "document-print", "Ctrl+P"],
+            ["link", "Link", "insert-link", "Ctrl+K"],
+            ["align_left", "Align left", "format-justify-left", "Ctrl+L"],
+            ["center", "Center", "format-justify-center", "Ctrl+E"],
+            ["align_right", "Align right", "format-justify-right", "Ctrl+R"],
+            ["justify", "Justify", "format-justify-fill", "Ctrl+J"]
+          ]
+        }
+      },
+      "name": "LibreOffice Impress",
+      "icon": "x-office-presentation-symbolic",
+      "rules": [
+        {
+          "match_desktop": "(?i)^(libreoffice-impress|org[.]libreoffice[.]LibreOffice[.]impress)[.]desktop$"
+        },
+        {
+          "match_app": "(?i)^(libreoffice-impress|org[.]libreoffice[.]LibreOffice[.]impress)$"
+        },
+        {
+          "match_executable": "(?i)^(soffice([.](bin|exe))?|libreoffice)$",
+          "match_title": "(?i)LibreOffice impress[ *]*$"
+        },
+        {
+          "match_app": "(?i)^(libreoffice|org[.]libreoffice[.]LibreOffice|soffice([.]bin)?)$",
+          "match_title": "(?i)LibreOffice impress[ *]*$"
+        }
+      ],
+      "examples": [
+        {
+          "desktop_id": "libreoffice-impress.desktop"
+        },
+        {
+          "app_id": "libreoffice-impress"
+        },
+        {
+          "executable": "soffice.bin",
+          "title": "Example - LibreOffice Impress"
+        },
+        {
+          "app_id": "org.libreoffice.LibreOffice",
+          "title": "Example \u2014 LibreOffice Impress"
+        }
+      ]
+    }
+  },
+  "icons": {
+    "document-edit": "U+E70F",
+    "document-new": "U+E8A5",
+    "document-open": "U+E8E5",
+    "document-page-setup": "U+E7C3",
+    "document-print": "U+E749",
+    "document-properties": "U+E946",
+    "document-save": "U+E74E",
+    "edit-clear": "U+E894",
+    "edit-copy": "U+E8C8",
+    "edit-cut": "U+E8C6",
+    "edit-find": "U+E721",
+    "edit-paste": "U+E77F",
+    "edit-redo": "U+E7A6",
+    "edit-select-all": "U+E8B3",
+    "edit-undo": "U+E7A7",
+    "format-justify-center": "U+E8E3",
+    "format-justify-fill": "U+E8D3",
+    "format-justify-left": "U+E8E4",
+    "format-justify-right": "U+E8E2",
+    "format-text-bold": "U+E8DD",
+    "format-text-italic": "U+E8DB",
+    "format-text-plaintext": "U+E8D2",
+    "format-text-underline": "U+E8DC",
+    "go-bottom": "U+E74B",
+    "go-down": "U+E74B",
+    "go-home": "U+E80F",
+    "go-jump": "U+E8A7",
+    "go-next": "U+E72A",
+    "go-previous": "U+E72B",
+    "go-top": "U+E74A",
+    "insert-link": "U+E71B",
+    "insert-text": "U+E8D2",
+    "list-add": "U+E710",
+    "media-playback-start": "U+E768",
+    "media-playback-stop": "U+E71A",
+    "media-seek-forward": "U+E72A",
+    "media-skip-backward": "U+E892",
+    "media-skip-forward": "U+E893",
+    "object-select": "U+E762",
+    "system-run": "U+E713",
+    "view-app-grid": "U+ECA5",
+    "view-conceal": "U+E7B3",
+    "view-dual": "U+E8F1",
+    "view-fullscreen": "U+E740",
+    "view-grid": "U+E80A",
+    "view-list": "U+E9D5",
+    "view-list-bullet": "U+E8FD",
+    "view-list-ordered": "U+E8FD",
+    "view-more": "U+E712",
+    "view-reveal": "U+E890",
+    "view-sort-ascending": "U+E71C"
+  },
+  "non_matches": [
+    {
+      "executable": "msedge.exe",
+      "title": "Document - Word"
+    },
+    {
+      "executable": "soffice.bin",
+      "title": "Example - LibreOffice Draw"
+    },
+    {
+      "app_id": "libreoffice",
+      "title": "Start Center"
+    },
+    {
+      "executable": "notepad.exe",
+      "title": "Example - LibreOffice Writer"
+    }
+  ]
+}
