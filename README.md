@@ -1,5 +1,7 @@
 # LibreOffice profiles for Macro Deck
 
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-003087?logo=paypal&logoColor=white)](https://www.paypal.com/donate/?hosted_button_id=B9X7MVK25XRS6)
+
 This project builds three individually importable profiles for LibreOffice. The toolbar keeps Save, Undo, Redo and Find available across all panels.
 
 | Package | GNOME application class | Controls |
